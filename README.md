@@ -145,7 +145,7 @@ This platform answers key business questions such as:
 - Scenario Modelling
 - Strategic Planning Analytics
 
-Phase 11 - Retail Measurement Analytics ✅
+### Phase 11 - Retail Measurement Analytics ✅
 
 - Canada RMS Lakehouse
 - StoreMaster Generation
